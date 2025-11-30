@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthConnect - Your Health, Simplified & Connected</title>
+    <script src="https://kit.fontawesome.com/5da7164252.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login/Registration Container -->
+    <div class="container" id="auth-container">
+        <div class="form-box login">
+            <form id="login-form">
+                <h1>Login</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="Username" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="Password" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="forgot-link">
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn" id="login-btn">Login</button>
+                <p>or login with social platforms</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </form>
+        </div>
+
+        <div class="form-box registrer">
+            <form id="register-form">
+                <h1>Registration</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="Username" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Phone number" required>
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="Password" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <button type="submit" class="btn" id="register-btn">Register</button>
+                <p>or register with social platforms</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-google"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </form>
+        </div>
+
+        <div class="toggle-box">
+            <div class="toggle-panel toggle-left">
+                <h1>Hello, Welcome!</h1>
+                <p>Don't have an account?</p>
+                <button class="btn register-btn">Register</button>
+            </div>
+            <div class="toggle-panel toggle-right">
+                <h1>Welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button class="btn login-btn">Login</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HealthConnect App Container -->
+    <div class="app-container" id="app-container">
+        <header class="header">
+            <div class="logo">HealthConnect</div>
+            <nav class="nav">
+                <div class="nav-item active" data-page="home">Home</div>
+                <div class="nav-item" data-page="doctors">Find Doctors</div>
+                <div class="nav-item" data-page="appointments">Appointments</div>
+                <div class="nav-item" data-page="records">Health Records</div>
+                <div class="nav-item" data-page="messages">Messages</div>
+            </nav>
+            <div class="user-actions">
+                <button><i class="fa-solid fa-bell"></i></button>
+                <button><i class="fa-solid fa-user"></i></button>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Home Page Content -->
+            <div class="page-content" id="home-page">
+                <!-- Hero Section -->
+                <section class="hero-section">
+                    <h1>Your Health, Simplified & Connected</h1>
+                    <p>Check symptoms with AI, find doctors, book appointments, and manage your health—all in one place</p>
+                    <div class="hero-buttons">
+                        <button class="primary-btn" id="symptom-checker-btn">Try AI Symptom Checker</button>
+                        <button class="secondary-btn" id="find-doctors-btn">Find Doctors</button>
+                    </div>
+                </section>
+
+                <!-- Features Section -->
+                <section>
+                    <h2 class="section-title">Everything You Need for Better Health</h2>
+                    <p style="margin-bottom: 20px; color: #666;">Comprehensive healthcare tools designed to keep you and your family healthy</p>
+                    
+                    <div class="features-section">
+                        <div class="feature-card">
+                            <h3>AI Symptom Checker</h3>
+                            <p>Get instant preliminary analysis of your symptoms with AI-powered recommendations</p>
+                            <a href="#" class="feature-link">Learn more →</a>
+                        </div>
+                        <div class="feature-card">
+                            <h3>Find Doctors</h3>
+                            <p>Search and connect with top-rated doctors in your area</p>
+                            <a href="#" class="feature-link">Learn more →</a>
+                        </div>
+                        <div class="feature-card">
+                            <h3>Book Appointments</h3>
+                            <p>Schedule appointments with ease and get reminders</p>
+                            <a href="#" class="feature-link">Learn more →</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Additional Features -->
+  <section>
+      <div class="features-section">
+     <div class="feature-card">
+         <h3>Health Records</h3>
+          <p>Access your medical records and prescriptions anytime</p>
+                            <a href="#" class="feature-link">Learn more →</a>
+                        </div>
+                        <div class="feature-card">
+                            <h3>Consult Online</h3>
+                            <p>Message doctors and nurses directly through the app</p>
+                            <a href="#" class="feature-link">Learn more →</a>
+                        </div>
+                        <div class="feature-card">
+                            <h3>Health Monitoring</h3>
+                            <p>Track vitals and sync with your smartwatch</p>
+                            <a href="#" class="feature-link">Learn more →</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Benefits Section -->
+                <section class="benefits-section">
+                    <div class="benefit-card">
+                        <h3>Save Time</h3>
+                        <p>No more waiting rooms. Get care on your schedule</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Secure & Private</h3>
+                        <p>Your health data is encrypted and protected</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Comprehensive Care</h3>
+                        <p>From symptoms to treatment, all in one place</p>
+                    </div>
+                </section>
+
+                <!-- Call to Action -->
+                <section class="cta-section">
+                    <h2>Ready to Take Control of Your Health?</h2>
+                    <p>Start with our AI symptom checker and get personalized health guidance in minutes</p>
+                    <button class="primary-btn">Start Free Health Check</button>
+                </section>
+            </div>
+
+            <!-- Doctors Page Content -->
+            <div class="page-content hidden" id="doctors-page">
+                <section class="search-section">
+                    <h2 class="section-title">Find Healthcare Providers</h2>
+                    <p style="margin-bottom: 15px; color: #666;">Search for top-rated doctors and clinics in your area</p>
+                    
+                    <input type="text" class="search-input" placeholder="Search by doctor name, specialty, clinic, or location...">
+                    
+                    <div class="filter-options">
+                        <select class="filter-select" id="specialty-select">
+                            <option>All Specialties</option>
+                            <option>Cardiology</option>
+                            <option>Dermatology</option>
+                            <option>Pediatrics</option>
+                            <option>Orthopedics</option>
+                         <select class="filter-select" id="clinic-select">
+                            <option>All Clinics</option>
+                            <option>City Medical Center</option>
+                            <option>Community Health Clinic</option>
+                            <option>University Hospital</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin: 15px 0; color: #666;">
+                        <strong>Doctors (4)</strong> | <strong>Clinics (5)</strong>
+                    </div>
+                    
+                    <div class="results-section">
+                        <div class="doctor-card">
+                            <div class="doctor-header">
+                                <div class="doctor-name">Dr. Michael Chen</div>
+                                <div class="rating">4.9 ★</div>
+                            </div>
+                            <div class="doctor-specialty">Cardiologist</div>
+                            <button class="book-btn">Book Appointment</button>
+                        </div>
+                        <div class="doctor-card">
+                            <div class="doctor-header">
+                                <div class="doctor-name">Dr. Sarah Johnson</div>
+                                <div class="rating">4.8 ★</div>
+                            </div>
+                            <div class="doctor-specialty">Dermatologist</div>
+                            <button class="book-btn">Book Appointment</button>
+                        </div>
+                        <div class="doctor-card">
+                            <div class="doctor-header">
+                                <div class="doctor-name">Dr. Robert Williams</div>
+                                <div class="rating">4.7 ★</div>
+                            </div>
+                            <div class="doctor-specialty">Pediatrician</div>
+                            <button class="book-btn">Book Appointment</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Appointments Page Content -->
+            <div class="page-content hidden" id="appointments-page">
+                <section class="appointments-section">
+                    <h2 class="section-title">My Appointments</h2>
+                    <p style="margin-bottom: 15px; color: #666;">Manage and track all your medical appointments</p>
+                    
+                    <div class="appointment-tabs">
+                        <div class="appointment-tab active" data-tab="upcoming">Upcoming (0)</div>
+                        <div class="appointment-tab" data-tab="past">Past (0)</div>
+                        <div class="appointment-tab" data-tab="cancelled">Cancelled (0)</div>
+                    </div>
+                    
+                    <div class="appointment-content">
+                        <div class="appointment-tab-content active" id="upcoming-content">
+                            <div class="empty-state">
+                                <h3>No upcoming appointments</h3>
+                                <p>You don't have any scheduled appointments at the moment</p>
+                                <button class="book-btn">+ Book an Appointment</button>
+                            </div>
+                        </div>
+                        <div class="appointment-tab-content" id="past-content">
+                            <div class="empty-state">
+                                <h3>No past appointments</h3>
+                                <p>You haven't had any appointments yet</p>
+                            </div>
+                        </div>
+                        <div class="appointment-tab-content" id="cancelled-content">
+                            <div class="empty-state">
+                                <h3>No cancelled appointments</h3>
+                                <p>You haven't cancelled any appointments</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Health Records Page Content -->
+            <div class="page-content hidden" id="records-page">
+                <section class="records-section">
+                    <h2 class="section-title">Health Records</h2>
+                    <p style="margin-bottom: 20px; color: #666;">Access your medical history, test results, and prescriptions</p>
+                    
+                    <div class="records-grid">
+                        <div class="record-card">
+                            <h3>Medical History</h3>
+                            <p>View your complete medical history</p>
+                            <button class="secondary-btn">View History</button>
+                        </div>
+                        <div class="record-card">
+                            <h3>Test Results</h3>
+                            <p>Access your lab and imaging results</p>
+                            <button class="secondary-btn">View Results</button>
+                        </div>
+                        <div class="record-card">
+                            <h3>Prescriptions</h3>
+                            <p>Manage your current medications</p>
+                            <button class="secondary-btn">View Prescriptions</button>
+                        </div>
+                        <div class="record-card">
+                            <h3>Immunizations</h3>
+                            <p>Track your vaccination history</p>
+                            <button class="secondary-btn">View Immunizations</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Messages Page Content -->
+            <div class="page-content hidden" id="messages-page">
+                <section class="messages-section">
+                    <h2 class="section-title">Messages</h2>
+                    <p style="margin-bottom: 20px; color: #666;">Communicate with your healthcare providers</p>
+                    
+                    <div class="messages-container">
+                        <div class="conversations-list">
+                            <div class="conversation active">
+                                <div class="conversation-avatar">DC</div>
+                                <div class="conversation-info">
+                                    <div class="conversation-name">Dr. Michael Chen</div>
+                                    <div class="conversation-preview">Thank you for your question. I recommend...</div>
+                                </div>
+                                <div class="conversation-time">2 days ago</div>
+                            </div>
+                            <div class="conversation">
+                                <div class="conversation-avatar">NC</div>
+                                <div class="conversation-info">
+                                    <div class="conversation-name">Nurse Catherine</div>
+                                    <div class="conversation-preview">Your test results are now available...</div>
+                                </div>
+                                <div class="conversation-time">1 week ago</div>
+                            </div>
+                        </div>
+                        
+                        <div class="message-area">
+                            <div class="empty-state">
+                                <h3>Select a conversation</h3>
+                                <p>Choose a conversation from the list to start messaging</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Suggestions Section (Visible on all pages) -->
+            <section class="suggestions-section">
+                <h2 class="section-title">Suggestions</h2>
+                <div class="suggestions-grid">
+                    <div class="suggestion-card">
+                        <h4>Enhance Health Records</h4>
+                    </div>
+                    <div class="suggestion-card">
+                        <h4>Add Telemedicine Consultations</h4>
+                    </div>
+                    <div class="suggestion-card">
+                        <h4>Implement Online Pharmacy</h4>
+                    </div>
+                </div>
+                <p style="color: #666; margin-bottom: 15px;">What would you like to change?</p>
+                <div style="display: flex; gap: 10px;">
+                    <button class="secondary-btn" style="color: #75d3d3; border-color: #75d3d3;">Visual Edit</button>
+                    <button class="secondary-btn" style="color: #75d3d3; border-color: #75d3d3;">Discuss</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 HealthConnect. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
